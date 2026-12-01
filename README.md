@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Sales & Business Intelligence Dashboard
+# 🛒 E-Commerce Sales & Business Intelligence 
 
 ### SQL | MySQL | Power BI | DAX | Data Analytics
 
