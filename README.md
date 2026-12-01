@@ -34,6 +34,16 @@ The objective of this project is to analyze e-commerce business performance and 
 
 ## 📊 Dashboard Pages
 
+
+### Page 1: Executive Overview
+
+![Executive Overview](Page-1-Executive-Overview.png)
+
+### Page 2: Product, Sales & Payment Analysis
+
+![Product Sales and Payment Analysis](Page-2-Product-Sales-Payment.png)
+
+
 ### Page 1: Executive Overview
 
 Provides a high-level overview of overall e-commerce performance.
